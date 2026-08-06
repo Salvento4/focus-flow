@@ -1,153 +1,155 @@
 # MOTION B — EMPLOYEE GIFTING (seasonal)
 
-Results tracked separately from Motion A. Runs mid-Aug → early Dec, then retires until
-2027. Same infrastructure, different reason to reply.
+Results tracked separately from Motion A. Runs mid-Aug → early Dec, then retires.
 
-**TARGET** — US companies, 100–500 employees (50–99 accepted at lower score), weighted
-toward professional services, healthcare, insurance/finance, hospitality and multi-site
-services — where merch spend is brand- and culture-led rather than uniform-led. Prospect
-score ≥ 55 (≥ 75 for Wave 1).
+## Core promise
 
-**TRIGGER — why this company**
-1. Fired the recognition/reward-merch or employee-swag intent topic at score ≥ 70 within
-   30 days.
-2. Employee count ≥ 100 (gift logistics only get real above about a hundred people).
-3. Seasonal window itself — this motion is time-boxed, which is a legitimate reason to
-   write now and a reason we can state honestly.
+**Employee gifting stops being a project.** You set a budget and approve the options;
+everyone picks their own item, size and address; we make and ship only what's chosen.
+No selection debate, no size collection, no address chasing, no distribution day, no
+leftovers.
 
-**PERSONA** — HR / People, Office Administration / Workplace, and Marketing. All three
-are tested; Marketing is first-class here, not an afterthought, because the clearest
-"this lands on me" evidence we found came from a marketing person.
+We are not selling holiday swag. We are selling the removal of the coordination work
+that sits between "we should do gifts" and "gifts arrived."
 
-**PAIN WE RECOGNIZE** — The hard part isn't placing the order. It's choosing one thing a
-few hundred different people will each be glad to get, then collecting the sizes and
-addresses to actually deliver it, against a hard calendar. Practitioners in Q4 ask *what
-should I give* — "what gifts should we give employees when nothing has universal
-appeal?" — far more than they ask for help shipping. The quiet fear is spending real
-money on something half the team won't use.
+**TARGET** — US companies, 100–500 employees (50–99 at lower score), weighted to
+professional services, healthcare, finance/insurance, hospitality, multi-site services —
+where merch spend is culture-led rather than uniform-led.
 
-**OFFER** — Set a budget per person; each person picks their own item and size; only
-what's chosen gets made and shipped. Removes the guess, removes the size-and-address
-collection, and removes the leftovers. In a year when 55% of buyers report being more
-price-sensitive and only 2% see easing, "you only pay for what someone actually picked"
-is a cost argument as much as a convenience one.
+**TRIGGER** — recognition/reward or employee-swag intent ≥70 within 30 days · employee
+count ≥100 (gift logistics only get real above ~100 people) · the seasonal window itself.
 
-**CTA LADDER** — E1 interest + ownership check → E2 permission → E3 soft time ask →
-E4 routing/release with a dated re-approach.
+**PERSONA** — HR/People, Office & Workplace Administration, Marketing. All three tested.
+One contact per company.
 
-**LEARNING HYPOTHESIS** — That taste-and-waste framing out-pulls logistics framing, and
-that the funded-choice mechanic answers both the "will people want this" worry and the
-budget worry in one move. *Falsified if* replies cluster on "too early, check back"
-(timing wrong — gifting starts in September) or "we don't do holiday gifts" (segment
-wrong).
+**PAIN WE RECOGNIZE** — It begins as one decision and becomes seven: pick something
+everyone will like, get it approved, collect sizes, collect addresses, track the budget,
+get it distributed, handle what's left over. Each step is small; together they're a
+month of background work landing in the busiest quarter.
+
+**LEARNING HYPOTHESIS** — That framing gifting as *a project to be removed* out-pulls
+both product framing and pure logistics framing, and that funded employee choice answers
+the taste worry and the budget worry at once. *Falsified if* replies cluster on "too
+early" (timing wrong) or "we don't do gifts" (segment wrong).
 
 ---
 
-## CADENCE
+## CADENCE — 5 touches, 22 days
 
-Four touches, ~19 days. Tue–Thu, 8am–noon recipient local. Plain text, no images, no
-attachments, no tracking pixel, no links. One contact per company. Any reply stops
-everything.
+Tue–Thu, 8am–noon recipient local. Plain text. No links, no images, no attachments, no
+tracking pixel. Any reply stops the sequence. E5 is final.
 
 ### B-E1 — Day 0 · Subject: `holiday gifts`
 
 > Hi [First],
 >
-> Are employee gifts something you're planning for this year at [Company]?
+> Are employee gifts something that comes through you at [Company]?
 >
-> Asking early because the part that eats the most time usually isn't the ordering —
-> it's picking one thing [~N] different people will all be happy with, then collecting
-> sizes and addresses to actually get it to them.
+> Asking now because it usually starts as one decision and turns into a project — picking
+> something, getting it approved, collecting sizes and addresses, then actually getting it
+> to everyone.
 >
-> We run it the other way around: you set a budget per person, each person picks their
-> own item and size, and we only make what's chosen.
->
-> Worth a look, or is this already handled?
+> Is that yours this year?
 >
 > — Salvatore
 
-*~90 words. Opens with a question about their plans rather than an assumption about
-their pain. Names the taste problem first (the verified anxiety), collection second.*
+*55 words. Very short. Names the sprawl without pitching anything. Ownership check.*
 
 **Persona variants — E1 opener only:**
+- **Office / Workplace Administration:** *"Are employee holiday gifts something that ends
+  up on your desk at [Company]? Asking now because it usually starts as one decision and
+  turns into a project…"*
+- **Marketing:** *"Do employee holiday gifts land with marketing at [Company]? They often
+  do — you own the brand, so anything with the logo on it tends to follow. It usually
+  starts as one decision and turns into a project…"*
 
-- **Office Administration / Workplace:** *"Are employee holiday gifts something that
-  comes through you at [Company]? Asking early because the part that eats the most time
-  usually isn't the ordering — it's picking one thing [~N] different people will all be
-  happy with, then chasing sizes and addresses to get it to them."*
-- **Marketing:** *"Are employee holiday gifts something that lands with marketing at
-  [Company]? It often does — you own the brand, so anything with the logo on it tends
-  to follow. The part that eats the most time is usually picking one thing [~N] people
-  will all be happy with, then collecting sizes and addresses."*
+*The marketing variant names the pattern without suggesting it shouldn't be theirs.
+Owning the brand is a legitimate reason the work follows them.*
 
-*The marketing variant names the pattern without ever saying it shouldn't be theirs —
-brand ownership is a legitimate reason it's their job, and the email respects that.*
-
-### B-E2 — Day +4 (same thread)
-
-> Hi [First] — one thing worth knowing on timing.
->
-> Most decorated holiday orders need to be placed by early October. Q4 is when every
-> embroidery shop in the country is booked solid.
->
-> We run our own machines so we move quicker than that, but the good products still run
-> out.
->
-> If it's useful I can put the actual dates in front of you — no obligation either way.
->
-> — Salvatore
-
-*~65 words. Real, verifiable production math — not manufactured scarcity. Permission
-CTA, no link.*
-
-### B-E3 — Day +11 (same thread)
+### B-E2 — Day +4 · *how the process gets easier*
 
 > Hi [First],
 >
-> One thing that tends to change the math: nothing gets produced until somebody picks
-> it. So you're not buying 200 units against a guess and finding 60 of them in a closet
-> in January.
+> Following up on the gift question.
 >
-> [OPTIONAL PROOF — one sentence, only if a verified Apparel Boss example exists.
-> Delete the line entirely if not.]
+> The way we usually run it: you set a budget per person and approve the options.
+> Everyone picks their own item and size, enters their own address, and we ship to them
+> directly.
 >
-> Worth a short call in the next couple of weeks, while this is still a calm decision?
+> You're not collecting anything, and nothing gets made that somebody didn't choose.
 >
-> — Salvatore
-
-*~70 words. The cost argument, concretely. "While this is still a calm decision" creates
-urgency by respecting their competence rather than pressuring them.*
-
-### B-E4 — Day +19 (same thread)
-
-> Hi [First] — last one from me on this.
->
-> If employee gifts sit with someone else there, point me their way and I'll take it out
-> of your inbox.
->
-> And if you're set for this year, just say the word — I'll check back after the
-> holidays rather than keep at it now.
+> Worth showing you how it works?
 >
 > — Salvatore
 
-*~55 words. Offering to disappear until January converts a no into a dated re-touch
-instead of a dead record.*
+*68 words. The mechanism, unnamed. "You're not collecting anything" removes the
+coordination; "nothing gets made that somebody didn't choose" handles budget control.*
 
----
+### B-E3 — Day +9 · *different pain angle + optional proof*
 
-## Seasonal framing shifts (same motion, changing calendar)
+> Hi [First],
+>
+> The part that usually decides this one is what happens to what's left.
+>
+> Order 200 of a single item and you're guessing on sizes and taste at the same time. The
+> extras sit somewhere until spring, and the budget's already spent.
+>
+> Ordering against actual picks means the money only goes toward things people wanted.
+>
+> [OPTIONAL PROOF — one verified sentence. Delete the line entirely if none exists.]
+>
+> How did it go last year?
+>
+> — Salvatore
 
-| Window | Framing | Note |
-|---|---|---|
-| Mid-Aug – early Sep | "Are you planning for this?" — calm, ahead of it | Expect "too early" replies; they are **timing data**, not failures. Log the stated window. |
-| Sep 8 – early Oct | Deadline math is live; decisions actually get made | The strongest window. Labor Day is Sep 7. |
-| Oct – mid-Nov | "Still doable, here's the real cutoff" | Honest about what's achievable. |
-| Mid-Nov – early Dec | Rescue framing only where real capacity exists | Never promise a date we can't hit. |
-| Mid-Dec | Stop. Pivot to Motion A and January. | Selling December delivery after the wall damages trust. |
+*~80 words. New angle: waste and budget. "How did it go last year?" invites a story
+rather than a decision — the highest-yield conversational CTA in this sequence.*
 
-## Links
+### B-E4 — Day +15 · *seasonal reason to reconsider*
 
-None in V1, same reasoning as Motion A — the demo store isn't ready to represent us.
+> Hi [First],
+>
+> Timing note, then I'll leave it alone.
+>
+> Most decorated orders need to be placed by early October to land before the holidays —
+> Q4 is when every shop in the country is backed up. We run our own machines so we move
+> quicker than most, but the good products still run out.
+>
+> If you're doing something this year, now is the easy version of this conversation. In
+> November it's a different one.
+>
+> Want the actual dates?
+>
+> — Salvatore
+
+*~85 words. Verifiable production math, not manufactured scarcity. "Now is the easy
+version of this conversation. In November it's a different one" creates urgency without
+pressure.*
+
+### B-E5 — Day +22 · *close / timing check*
+
+> Hi [First],
+>
+> Last one from me on gifts.
+>
+> If someone else handles this at [Company], point me their way and I'll ask them. If
+> you're set for this year, just say so — I'll check back after the holidays rather than
+> keep at it now.
+>
+> — Salvatore
+
+*~48 words. Referral, clean no, or a dated re-touch that converts a seasonal miss into a
+January conversation.*
+
+## Seasonal framing shifts
+
+| Window | Framing |
+|---|---|
+| Mid-Aug – Sep 7 | "Are you planning for this?" — calm and ahead of it. Expect "too early"; log the stated window, it's timing data |
+| Sep 8 – early Oct | Strongest window. Deadline math live, decisions actually made |
+| Oct – mid-Nov | "Still doable, here's the real cutoff" |
+| Mid-Nov – early Dec | Rescue framing **only where real capacity exists** |
+| Mid-Dec | Stop. Motion B retires; Motion A and January take over |
 
 ## Signature (every email)
 

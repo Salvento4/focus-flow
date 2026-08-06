@@ -17,9 +17,11 @@ actually has to make.
 
 ### Targeting and system
 - [execution/prospect-score.md](execution/prospect-score.md) — why is this company being emailed
+- [execution/persona-routing.md](execution/persona-routing.md) — HR vs Marketing vs Office vs Operations
+- [execution/wave-plan.md](execution/wave-plan.md) — Wave 0, Wave 1, scale gates, pause conditions
 - [execution/intent-strategy.md](execution/intent-strategy.md) — 8 topics, measured pools, and why intent is a boost not a qualifier
 - [execution/personalization-rules.md](execution/personalization-rules.md) — signal → angle
-- [execution/sending-identity-spec.md](execution/sending-identity-spec.md) — spec and costs, no purchases
+- [execution/sending-identity-spec.md](execution/sending-identity-spec.md) — spec, purchase list, costs; nothing bought
 - [execution/prospect-loop.md](execution/prospect-loop.md) — discover → qualify → send → classify → learn
 
 ### Learning system
@@ -44,6 +46,11 @@ actually has to make.
   unusable; every account still passes the fit gate.
 - **Personalization is the selection reason.** If we can't say why this person got this
   email, it doesn't send.
-- **Waves, not volume.** Wave 0 is 15 contacts. Volume increases only because the last
-  wave was clean.
-- **Qualified conversations and revenue over send counts.**
+- **One contact per company.** A "not me" reply teaches us more than four simultaneous
+  emails that make Apparel Boss look automated.
+- **Promises must survive a bad day.** No claim in copy depends on an operational
+  guarantee Apparel Boss hasn't confirmed it can hold at volume.
+- **Waves, not volume.** Wave 0 is 15 contacts. Cohorts overlap so learning compounds;
+  volume increases only because the last wave was clean.
+- **Qualified conversations and revenue over send counts.** Opens and clicks are
+  diagnostic only — tracking is off in V1.

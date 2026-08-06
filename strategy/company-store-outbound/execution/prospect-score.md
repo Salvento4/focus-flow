@@ -40,6 +40,24 @@ If the Brain cannot produce that sentence, the prospect does not enter the campa
 **Intent can never lift a company past the fit gate.** A company failing COMPANY FIT
 is out regardless of a score of 100 — this is exactly what the intent-quality audit
 demands (roughly half the top-scoring pool is schools, nonprofits and junk records).
+Intent ranks companies **inside** an already-qualified population. It never rescues fit.
+
+**Intent fields tagged on every prospect** (whether or not intent fired), so the
+intent-vs-non-intent comparison is possible later:
+
+| Field | Example |
+|---|---|
+| `intent_topic` | "Employee Recognition and Reward Merch {Apparel Boss}" |
+| `intent_score` | 91 |
+| `intent_audience_strength` | B |
+| `intent_date` | 2026-07-25 |
+| `intent_influenced_selection` | true / false |
+| `intent_points_awarded` | 14 |
+
+`intent_influenced_selection` is true only when the intent points changed the outcome —
+i.e. the prospect would have scored below its wave threshold without them. That's the
+field that makes the eventual question answerable: **did intent predict revenue, or just
+predict noise?**
 
 ### 4. PERSONA FIT — 15 points
 | Input | Points |

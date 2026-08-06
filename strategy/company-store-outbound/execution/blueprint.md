@@ -1,169 +1,179 @@
-# Company Store Outbound — Execution Blueprint
+# Execution Package — New Client Outbound
 
-New-client acquisition. Sal-only sender. Nothing sent, nothing purchased.
-Companion documents: [Motion A](motion-a-onboarding.md) · [Motion B](motion-b-gifting.md) ·
-[Prospect Score](prospect-score.md) · [Intent Strategy](intent-strategy.md) ·
-[Personalization Rules](personalization-rules.md) · [Sending Identity](sending-identity-spec.md) ·
-[Prospect Loop](prospect-loop.md)
-
-## How the corrections landed
-
-**Respectful framing.** No email says or implies "this shouldn't be your job." The
-insight stays internal. Customer-facing, it becomes: *you shouldn't have to coordinate
-every detail by hand.* Motion A asks "is that yours, or does someone else handle it?"
-Motion B's marketing variant says brand ownership is a legitimate reason it follows them.
-Nothing talks down to a recipient about their own role.
-
-**Time back is the outcome, not the headline.** Every email opens on a recognizable
-responsibility and lets relief follow from it: *fewer things to run per hire · nothing to
-chase · nothing left in a closet in January.* Nobody is told they'll save hours.
-
-**Company Store never appears in a cold email.** It's introduced at E2/E3 as *how* —
-"people pick their own size from what you've approved" — once relevance exists.
+Sal-only sender. **Nothing sent. Nothing purchased.** Ready for Sal's review of the
+campaign and approval of the infrastructure.
 
 ---
 
-# A. ONBOARDING V1 → [motion-a-onboarding.md](motion-a-onboarding.md)
+## A. ONBOARDING CADENCE → [motion-a-onboarding.md](motion-a-onboarding.md)
 
-Evergreen. Target 100–500 employees in outfitting industries; trigger is hiring growth
-≥10%, company-store intent, or a uniform-heavy workforce; personas HR/People with
-Operations as the substitute where HR is thin. Recognizes the per-hire restart and the
-before-day-one deadline. Four touches over 19 days. Full copy, persona variants and
-falsification conditions in the motion doc.
+Evergreen. 5 touches over 22 days: Day 0 / +4 / +9 / +15 / +22.
 
-# B. GIFTING V1 → [motion-b-gifting.md](motion-b-gifting.md)
+**Core promise, corrected:** *set it up once and every hire after that runs the same way
+without anyone coordinating it.* Not "everything arrives before day one." Speed is
+supporting proof only — copy says our own shop makes it "usually days rather than weeks,"
+never guaranteed. **The promise survives a late shipment**, which matters because we
+should not build a campaign on an operational commitment Apparel Boss hasn't confirmed it
+can hold at volume.
 
-Seasonal, mid-Aug to early Dec. Target 100–500 employees weighted to professional
-services, healthcare, finance/insurance, hospitality; trigger is recognition/swag intent
-plus the seasonal window; personas HR, Office Administration and Marketing, all three
-tested. Recognizes the choose-something-nobody-hates problem, not the logistics problem.
-Four touches over 19 days, with framing that shifts as the season moves.
+| Touch | Job |
+|---|---|
+| E1 | Recognizable problem. 62 words, no pitch. "Is that yours, or does it sit with someone else?" |
+| E2 | How it gets easier — approve once, hires pick their own size. "Same process whether it's two hires a month or twenty." |
+| E3 | New angle: sizes specifically. Optional verified proof. "How are you handling that part today?" |
+| E4 | January hiring as a reason to reconsider + honest setup effort ("about a week, most of it you telling us what you want") |
+| E5 | Close. Referral, clean no, or a date to come back. Final — nothing follows it. |
 
-**Kept separate on purpose.** Same infrastructure, different reasons to reply, different
-results. Collapsing them would leave us unable to tell whether an angle failed or a
-season did.
+Persona variants for Operations and Owner/President change the E1 opener only.
 
-# C. TARGETING SCORE → [prospect-score.md](prospect-score.md)
+## B. GIFTING CADENCE → [motion-b-gifting.md](motion-b-gifting.md)
 
-100 points across Company Fit (35), Need Signal (30), Intent (20), Persona Fit (15).
-Wave 1 at ≥75, Wave 2+ at ≥55, nothing below 40. Hard disqualifiers zero the score
-regardless of intent: school districts, government, nonprofits, staffing agencies, other
-promo companies, unverifiable headcount. No reachable target-persona contact means no
-entry. Every prospect carries a **written selection sentence** that Sal can read and
-judge; no sentence, no send.
+Seasonal, mid-Aug → early Dec. Same 5-touch spacing.
 
-# D. ZOOMINFO INTENT STRATEGY → [intent-strategy.md](intent-strategy.md)
+**Core promise:** *gifting stops being a project.* Not holiday swag. The pitch is removal
+of the coordination between "we should do gifts" and "gifts arrived" — selection,
+approvals, sizes, addresses, budget, distribution, leftovers.
 
-**Eight topics exist, not three** — including two unused geo topics. Measured pool, US
-50–999 employees: 1,520 signals; **601 at score ≥70**; 328 at ≥90 within the last month;
-**123 in NY/NJ/CT**; 136 in uniform-heavy industries. Feed is live (weekly stamps through
-Aug 1). One topic returns zero and needs rebuilding.
+| Touch | Job |
+|---|---|
+| E1 | "It starts as one decision and turns into a project." 55 words. Ownership check. |
+| E2 | How it gets easier — you set the budget, they pick. "You're not collecting anything." |
+| E3 | New angle: leftovers and wasted budget. "How did it go last year?" |
+| E4 | Real October production math. "Now is the easy version of this conversation. In November it's a different one." |
+| E5 | Close. Referral, or a January re-touch. Final. |
 
-**And the finding that governs how we use it:** of the ten highest-scoring companies in
-our core size band, roughly half are unusable — a school district, a county parks
-department, a sorority, a frozen yogurt shop tagged at 100–500 employees, a generic junk
-record, and one whose listed website doesn't match its name. **Intent is a boost inside
-the score, never a qualification.** It also silently picks the motion — and we never
-imply we can see what they've been researching.
+Persona variants for Office Admin and Marketing change the E1 opener only.
 
-# E. PERSONALIZATION RULES → [personalization-rules.md](personalization-rules.md)
+**Both motions kept fully separate** — different reasons to reply, separate results.
 
-Signal → angle, with the selection reason as the personalization. Hiring growth →
-onboarding. Multiple locations → distribution. Gifting intent → gifting. Large headcount
-→ coordination scale. Marketing persona → brand-ownership framing. No cosmetic
-personalization, no fabricated specifics, no reference to intent.
+## C. PROSPECT SCORE → [prospect-score.md](prospect-score.md)
 
-# F. FIRST WAVE — the smallest useful population
+Transparent 100 points, no opaque model: **Company Fit 35 · Need Signal 30 · Intent 20 ·
+Persona Fit 15.** Hard disqualifiers zero the score regardless of intent (school
+districts, government, nonprofits, staffing agencies, other promo companies, unverifiable
+headcount). No reachable target-persona contact means no entry.
 
-**Wave 0 — 15 prospects (infrastructure proof, not a marketing test).** One motion,
-one persona, hand-picked from the highest-scoring tri-state accounts. Purpose: confirm
-authentication passes, mail lands in inboxes, merge fields render, replies route to Sal,
-and Salesloft behaves with tracking off. Fifteen is enough to catch a broken setup and
-too few to burn anything. Gate to proceed: ≥97% delivered, zero authentication failures,
-zero complaints, rendered emails match their selection sentences.
+Every prospect carries a written selection sentence:
 
-**Wave 1 — 50 prospects.** Split 25 Motion A / 25 Motion B, prospect score ≥75, drawn
-from intent-active and high-fit cold accounts. Purpose: first read on reply quality and
-targeting accuracy. At four touches over three weeks this is ~10 sends/day — comfortably
-inside one warmed mailbox.
+> *"~180-employee specialty contractor, 4 locations, headcount up 14% this year, HR
+> Manager reachable — Motion A on the hiring-growth signal."*
 
-Wave 1 is deliberately too small to produce statistical confidence, and that is the
-point: it is a **safety and accuracy check**, not the experiment. The experiment
-accumulates across waves.
+No sentence, no send. Sal can audit any prospect in five seconds.
 
-# G. SCALE PLAN
+## D. PERSONA ROUTING → [persona-routing.md](persona-routing.md)
 
-| Wave | Prospects | Cumulative | Advance only if |
-|---|---|---|---|
-| **0** | 15 | 15 | Delivery ≥97%, auth clean, zero complaints, rendering correct |
-| **1** | 50 | 65 | Bounce <2%, zero complaints, ≥1 human reply, no "wrong person" pattern, selection sentences hold up on review |
-| **2** | 100 | 165 | Bounce <2%, complaints 0, reply rate ≥3%, positive replies ≥1, no cell at 2+ hostile replies |
-| **3** | 150 | 315 | Same guardrails; both motions still viable or the losing one rewritten |
-| **4** | ~100–150 | ~360–450 | Steady state; allocation follows the league tables |
+**One primary contact per company.** Size sets the shape (Office Admin/Owner under 100,
+HR from 100 up), motion adjusts it (Operations outranks HR for onboarding in uniform-heavy
+industries; Marketing takes primary for gifting in brand-led businesses), record quality
+breaks ties, Manager/Director beats C-level. Never Procurement, Talent Acquisition,
+Facilities, IT or Finance.
 
-Each wave holds for one full sequence (≈3 weeks) before the next launches, so problems
-surface before they scale. **Any guardrail breach pauses everything, not just the
-offending cell** — at these volumes one bad batch is a meaningful share of total sends.
-Wave 3+ requires the second mailbox to stay under 30 sends/day.
+A "not me" reply is treated as a result, not a failure: log it, start a fresh sequence to
+whoever they name that opens with the referral, and re-point the cell at 25%+ referral
+rate.
 
-Volume never increases to hit a number. It increases because the previous wave was
-clean.
+## E. PERSONALIZATION RULES → [personalization-rules.md](personalization-rules.md)
 
-# H. SENDING IDENTITY → [sending-identity-spec.md](sending-identity-spec.md)
+The angle comes from the selection reason. Hiring growth → onboarding. Multi-location →
+distribution. Gifting intent → gifting. Marketing persona → recurring responsibility for
+branded items. Large headcount → coordination scale.
 
-One lookalike domain, two mailboxes in Sal's real name, SPF + DKIM + DMARC before any
-send, 21-day organic warm-up (no artificial engagement services), 20–30 sends/mailbox/day,
-Postmaster + SNDS monitoring, verified lists, plain-text opt-out honored same day.
-Salesloft open-pixel and link tracking **off**. Cost: ~$30 to launch, ~$15/month.
-Two things need verifying rather than assuming: whether Sal's Salesloft seat can connect
-a mailbox on a second domain, and whether the Gmail connection that dropped in February
-is now stable.
+Only four things vary: motion, persona variant of the E1 opener, verified employee scale,
+industry vocabulary. **Never** reference intent data, invent observations, claim prior
+contact, or state a location count we haven't verified.
 
-**Nothing purchased. One approval needed** (§J). The 21-day warm-up is the critical path.
+## F. WAVE 0 → [wave-plan.md](wave-plan.md)
 
-# I. LEARNING PLAN — what turns V1 into V2
+15 contacts. Motion A only, HR only, score ≥80, 100–500 employees, NY/NJ/CT, verified
+email accuracy ≥90, ~8 with intent / ~7 without, zero Apparel Boss history. Sal reads all
+15 selection sentences and rendered emails before send.
 
-Metrics, cells and decision rules: [learning-scorecard.md](../system/learning-scorecard.md).
-Reply classification: [reply-taxonomy.md](../system/reply-taxonomy.md).
-Version sequencing: [test-roadmap.md](../system/test-roadmap.md).
+Validates 14 mechanics: Salesloft creation, dedupe, authentication, correct recipient,
+correct personalization, merge fields, send timing, delivery, bounce capture, reply
+capture, classification, human routing, unsubscribe, attribution.
 
-V1 closes when both motions have run ~150 prospects through a full sequence. The five
-questions it must answer, each with a pre-committed consequence:
+## G. WAVE 1 → [wave-plan.md](wave-plan.md)
 
-1. **Which motion earns better replies?** → winner takes ~70% of V2 volume.
-2. **Who actually owns this?** Referral rate and "not my job" rate by persona → V2
-   retargets to whoever the referrals point at.
-3. **Does intent lift anything?** Intent-tagged vs cold within the same motion → if flat,
-   intent drops out of the score; if strong, it becomes the primary gate.
-4. **Which pain sentence resonates?** Harvested verbatim replies → V2 copy gets written
-   in prospect phrasing, not ours.
-5. **Where does the funnel actually leak** — no replies, replies without conversations,
-   or conversations without opportunities? Each has a different fix and V2 fixes exactly
-   one.
+50 contacts, four cells of 12–13. **Three questions, nothing else:**
 
-V2 also inherits three queued items: the uniform/no-rental-contract motion (a genuinely
-distinct pitch for trades, where documented resentment of 5-year auto-renew contracts is
-an open flank), the demo-store link test once the storefront has had its visual pass, and
-proof lines added to E3 as verified examples become available.
+1. **Onboarding or gifting?** — Motion A (25) vs Motion B (25)
+2. **Which persona owns it?** — HR vs Office/Marketing on identical gifting copy
+3. **Does intent help?** — ~50% intent-tagged across all cells, read as a cross-cut
 
-# J. SAL DECISIONS — the only things genuinely blocking launch
+One subject per motion, one cadence, one CTA ladder. No subject tests, no CTA tests, no
+length tests — those wait for V2.
 
-1. **Approve the sending identity** — one domain, two mailboxes, ~$30 now and ~$15/month,
-   then a 21-day warm-up. *This is the critical path.* Approving this week puts first
-   sends around Aug 31–Sep 2 and lands Motion B inside the strongest gifting window.
-   Declining is workable — V1 runs from the primary domain at 15/day, Wave 1 only — but
-   it risks customer mail delivery to save $30.
-2. **Approve the copy** for both motions, in Sal's voice. Change anything that doesn't
-   sound like him; the drafts are a starting point, not a finished script.
-3. **Confirm the operational promise before we make it in writing** — can Apparel Boss
-   reliably ship a single new hire's item before their start date, at volume, without
-   Sal personally shepherding each one? Motion A's entire premise is that promise. If the
-   honest answer is "usually," the copy softens accordingly.
-4. **Commit to the reply SLA** — every reply gets a personal answer within one business
-   day. A warm lead already slipped once this year. At 15–50 prospects per wave this is
-   minutes of attention, and it is the whole point of running small.
+**Launches at Wave 0's E2 (~day 6), not at Wave 0's completion.** Safety signals appear in
+days; business signals take weeks and mature while later cohorts run. Cohorts overlap by
+design.
 
-**Not blocking, do when convenient:** supply verified customer examples for E3 proof
-lines; schedule the demo-store visual pass; write the ICP and personas into ZoomInfo's
-GTM context (currently empty) so its own scoring improves; rebuild or retire the dead
-intent topic.
+## H. SCALE CONDITIONS → [wave-plan.md](wave-plan.md)
+
+15 → 50 → 100 → 150 → steady state. Each gate is the *prior wave's early-touch health*,
+never its completion: authentication clean, bounce <2%, zero complaints, no
+wrong-recipient, rendering correct, and from Wave 2 a minimum reply threshold. Second
+mailbox required above 30 sends/day. Volume rises because the last wave was clean, never
+to hit a number.
+
+## I. PAUSE CONDITIONS → [wave-plan.md](wave-plan.md)
+
+**Full stop:** any authentication failure · bounce ≥3% · **any spam complaint** · wrong
+recipient · personalization not matching the selection sentence · an unsubscribe not
+honored · a reply not captured · an unsourceable claim in copy · domain reputation below
+Medium.
+**Cell pause:** two hostile replies · reply rate <1% over 100+ sequences · 40%+ wrong-person.
+**Motion B pause:** past the honest production cutoff, and mid-December.
+Restart needs written cause, fix, and Sal's sign-off.
+
+## J. SENDING IDENTITY PURCHASE LIST → [sending-identity-spec.md](sending-identity-spec.md)
+
+One lookalike domain (~$12–15/yr) + two Google Workspace mailboxes (~$14.40/mo) + bulk
+email verification (~$2–5). **~$30–35 to launch, ~$15/month.** Postmaster, SNDS, SPF,
+DKIM, DMARC all free configuration. No domain portfolio, no warm-up subscriptions.
+
+21-day organic warm-up, no artificial engagement services. Salesloft tracking pixel and
+link tracking **off**. Two items to verify rather than assume: whether Sal's Salesloft
+seat can connect a mailbox on a second domain, and whether the Gmail connection that
+dropped in February 2026 is stable.
+
+**`apparelboss.com` is not a fallback.** It carries live customer correspondence, and a
+complaint rate above 0.3% throttles the whole domain. If the identity isn't approved, the
+campaign waits.
+
+## K. SAL DECISIONS — what genuinely blocks launch
+
+1. **Approve the sending identity** — ~$30 now, ~$15/month, then 21 days of warm-up.
+   *This is the critical path.* Approving this week puts Wave 0 around Aug 31–Sep 2 and
+   lands Motion B inside the strongest gifting window.
+2. **Approve the copy** for both motions. Change anything that doesn't sound like you —
+   the standard is "could Sal have written this to this person," and you're the only one
+   who can answer that.
+3. **Confirm what we can honestly promise operationally.** The current copy claims a
+   repeatable process and says speed is "usually days rather than weeks." If even that is
+   optimistic at volume, say so and the wording softens again. Nothing in the campaign
+   should promise something production can't hold.
+4. **Commit to the reply SLA** — every reply answered personally within one business day.
+   At 15–50 prospects per wave that's minutes, and it's the entire point of running small.
+
+**Not blocking:** verified customer examples for E3 proof lines (both cadences work
+without them) · demo-store visual pass (no V1 email contains a link) · writing the ICP and
+personas into ZoomInfo's empty GTM context · rebuilding the dead intent topic.
+
+---
+
+## Learning model and metrics
+
+Every send records **WHO** (company, persona, role, size, industry) · **WHY**
+(qualification reason, intent fields, motion) · **WHAT** (subject, message, CTA, cadence
+version) · **WHEN** (send time, sequence step) · **RESULT** (delivered, bounced, replied,
+reply class, qualified, opportunity, order, revenue).
+
+Compared by motion, persona, industry, size, intent vs non-intent, pain angle, CTA,
+sequence. Metric priority: **revenue → opportunities → qualified conversations → positive
+replies → total replies → delivery.** Opens and clicks are diagnostic only — and tracking
+is off in V1, so replies are the measure.
+
+Reply classification (15 categories, with special attention to *why they said no*):
+[reply-taxonomy.md](../system/reply-taxonomy.md).
+Scorecard and decision rules: [learning-scorecard.md](../system/learning-scorecard.md).
+Full loop from discovery to learning: [prospect-loop.md](prospect-loop.md).

@@ -67,19 +67,33 @@ email. Spam complaints: target under 0.1%, absolute ceiling 0.3%. At our volumes
 means roughly **one complaint per 1,000 sends is the entire budget** — a single
 complaint inside a 300-send wave pauses the cell for review.
 
-## Costs
+## J. PURCHASE LIST — nothing bought, for Sal's approval
 
-| Item | Cost |
-|---|---|
-| Domain registration (1 yr) | ~$12–15 |
-| Google Workspace Business Starter × 2 mailboxes | ~$14.40/mo (~$173/yr) |
-| Email verification, ~400 contacts | ~$2–5 one-off |
-| Google Postmaster / Microsoft SNDS | free |
-| Optional seed-list placement testing | $0–50/mo (skippable in V1) |
-| **To launch** | **~$30–35** |
-| **Ongoing** | **~$15/mo** |
+| # | Item | Spec | Cost |
+|---|---|---|---|
+| 1 | Domain registration | One lookalike, 1 year, auto-renew on, WHOIS privacy | ~$12–15 |
+| 2 | Google Workspace Business Starter | 2 mailboxes × ~$7.20/user/mo | ~$14.40/mo |
+| 3 | Email verification | ~400–500 addresses, one-off bulk | ~$2–5 |
+| 4 | Google Postmaster Tools | Enrollment | free |
+| 5 | Microsoft SNDS | Enrollment | free |
+| 6 | DNS records | SPF, DKIM, DMARC — configuration only | free |
+| | **To launch** | | **~$30–35** |
+| | **Ongoing** | | **~$15/month** |
 
-Pricing is from published list rates and should be confirmed at purchase.
+Pricing from published list rates; confirm at purchase. No portfolio of domains, no
+warm-up service subscriptions, no deliverability SaaS. One domain, two mailboxes.
+
+**Configuration checklist (after purchase, before any send):**
+1. Domain registered, 301-redirect to apparelboss.com live
+2. Both mailboxes created in Sal's real name
+3. SPF TXT record published and verified
+4. DKIM 2048-bit key generated, published, verified in Workspace
+5. DMARC published at `p=none` with `rua` reporting; tighten to `p=quarantine` after 30
+   clean days
+6. Postmaster Tools + SNDS enrolled
+7. Salesloft connection tested on both mailboxes; **open-pixel and link tracking off**
+8. 21-day organic warm-up complete
+9. Test send to a seed inbox set confirms inbox placement
 
 ## The single approval Sal needs
 
@@ -88,12 +102,14 @@ Pricing is from published list rates and should be confirmed at purchase.
 > existing Salesloft mailboxes are untouched.
 
 **Timeline consequence:** the 21-day warm-up is the critical path. Approving now puts
-first sends around **August 31 – September 2**, which lands Motion B inside the strongest
+Wave 0 around **August 31 – September 2**, which lands Motion B inside the strongest
 gifting window (Sept 8 – early Oct). Every week of delay pushes into a worse window.
 
-## If Sal declines the separate identity
+## The primary domain is not an alternative
 
-V1 can still run from `sal@apparelboss.com` at reduced volume — cap 15/day, Wave 1 only,
-tracking off, and stop at the first complaint. It is a real option, it costs nothing, and
-it starts immediately. It is not the recommendation: it puts customer-facing mail
-delivery on the line to save $30.
+`apparelboss.com` carries quotes, invoices, order confirmations and live customer
+threads. It is not available for scaled cold prospecting. Cold outbound generates
+complaints as a matter of arithmetic, and a complaint rate above 0.3% throttles the
+entire domain — putting customer correspondence at risk to save about $30. If the
+sending identity isn't approved, the campaign waits; it does not fall back to the
+primary domain.
