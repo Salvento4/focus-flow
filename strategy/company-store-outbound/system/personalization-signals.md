@@ -13,7 +13,7 @@ cite the source field, the sentence doesn't ship.
 |---|---|---|
 | Company size band | ZoomInfo employee count | Cell assignment; scales the scenario ("collecting 80 sizes" vs "300 sizes") |
 | Industry group | ZoomInfo industry codes | Vocabulary choice (crew/field team vs staff/team), scenario choice (uniforms vs office swag) |
-| Number of locations | ZoomInfo locations data | Multi-location scenario eligibility; "across your N locations" only if N is confirmed |
+| Multi-location structure | ZoomInfo sub-unit/hierarchy filters + manual verify (no direct locations-count field exists) | Multi-location scenario eligibility; a specific location count may be stated ONLY if verified per-account (their website, verified news) |
 | Role/title + department | ZoomInfo contact record | Which pain scenario leads; how the "is this yours?" question is phrased |
 | Geography | ZoomInfo | Shipping/seasonal nuance; nothing cute |
 
