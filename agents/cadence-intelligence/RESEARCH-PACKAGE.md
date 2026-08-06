@@ -3,6 +3,13 @@
 Research workstream deliverable, Aug 6 2026. **Nothing sent. No Salesloft changes. No
 ZoomInfo credits consumed. No production code.** Wave 0 remains paused and intact.
 
+> ⚠️ **Partially superseded.** [RESEARCH-UPDATE.md](RESEARCH-UPDATE.md) corrects an
+> overcorrection in this document: it treated *"zero observed orders in a partial payment
+> sample"* as near-disqualifying for onboarding, gifting and uniform programs. That
+> inference was invalid — 71 invoices against ~3,000 IDs cannot support an absence claim.
+> Motion states, portfolio roles and the V1 test design in the update take precedence.
+> The research findings below stand; the strategy calls built on that inference do not.
+
 Evidence rules: **[research/evidence-grammar.md](research/evidence-grammar.md)** — every
 finding below carries state (`VERIFIED`/`INFERRED`/`ESTIMATED`/`UNKNOWN`), provenance,
 source, date, confidence and scope.

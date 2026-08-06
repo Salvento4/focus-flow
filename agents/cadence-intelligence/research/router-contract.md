@@ -18,7 +18,33 @@ credits, or maintains a prospect database.
 
 ---
 
-## §10 — What Cadence Intelligence needs about each prospect
+## §10a — What the Router receives about each MOTION
+
+Supplied by Cadence Intelligence, consumed by routing and scoring. This is what lets the
+system distinguish a **proven fit** from a **promising experiment** and apply different
+confidence and volume ceilings to each.
+
+```
+motion: {
+  id,
+  evidence_state:      PROVEN_INTERNAL | PROVEN_INTERNAL_WITH_CONCENTRATION_RISK
+                     | SUPPORTED_EXTERNAL | EXPERIMENTAL | HYPOTHESIS,
+  internal_strength:   HIGH | MED | LOW | UNKNOWN,
+  external_strength:   HIGH | MED | LOW | UNKNOWN,
+  concentration_risk:  HIGH | MED | LOW | NA,
+  geography_relevance: LOCAL_ADVANTAGED | NEUTRAL | UNKNOWN,
+  trigger_relevance:   [{trigger_id, planning_window, outreach_window, execution_window}],
+  persona_evidence:    [{persona, confidence}],
+  experiment_status:   CONTROL | EXPLORATION | ATTACH_ON | HOLD,
+  volume_cap           // absolute or % of wave; exploration and concentrated
+                       // motions carry lower ceilings than controls
+}
+```
+
+Values live in [motion-evidence-map.md](motion-evidence-map.md). **A motion whose
+`evidence_state` is `HYPOTHESIS` must not be routable to cold outbound at all.**
+
+## §10b — What Cadence Intelligence needs about each prospect
 
 Every field carries `{value, evidence_state, provenance, date_observed}`. A missing field
 is `UNKNOWN`, never a default. **Any field arriving without an evidence state is rejected.**
