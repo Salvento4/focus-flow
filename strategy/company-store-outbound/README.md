@@ -24,6 +24,12 @@ sent — everything is prepared for Sal's review.
 
 - Sal-only sending. No volume optimization — qualified conversations and revenue over
   send counts.
-- Sell removal-of-work, not merchandise. The store is the mechanism, not the pitch.
+- Sell removal-of-work, not merchandise. The store is the mechanism, not the pitch —
+  and the phrase "company store" never appears in a cold email, because buyers don't
+  use it.
+- Lead with ownership relief ("this shouldn't be your job") and spend control ("the
+  money shouldn't be wasted"), not "time back." The research contradicts the time-back
+  frame; see `research/persona-reality.md`.
 - One recognizable problem per email. No feature dumps, no fake personalization.
-- Every experiment tests a named hypothesis with a pre-committed decision rule.
+- Every experiment tests a named hypothesis with a pre-committed decision rule and a
+  written falsification condition.

@@ -6,21 +6,41 @@ live in `cadence/v1-cadence.md`.
 
 ---
 
-## The three things that matter most
+## The four things that matter most
 
-Before the fourteen sections, the three findings that should change what we do:
+Before the fourteen sections, the findings that should change what we do:
 
-**1. Keep the Company Store as the system; stop leading with it.** "Free company store"
-is commoditized — 45% of promo distributors already offer stores (up from 38% in 2021),
-one platform alone has launched 1.5M of them, and every local shop and national
-platform advertises "free setup, no minimums." Worse, the industry's own data says
-low-volume stores go stale and get abandoned ("the Costco effect"), and that
-**employees won't buy branded merchandise with their own money** — a store without
-funded allowances or gift credits is a website nobody visits. This doesn't contradict
-the mission's instinct, it sharpens it: sell the *recurring task we remove*, deliver the
-store as the machine underneath, and reveal it progressively.
+**0. "Time back" is our language, not theirs — and it's the weakest of the available
+frames.** This is the finding I'd most want challenged, because it contradicts the
+brief. Across every practitioner channel we could reach, nobody described this work in
+hours saved. What they actually say is *"Part of my job, which I dunno why it is me, is
+to order swag for the company"* and *"I feel like it's a waste of money 🥴"* and *"what
+gifts should we give employees when nothing has universal appeal?"* Every "hours saved /
+weeks hunting down addresses" phrasing we found traces back to a company selling swag
+software. The two real feelings are **ownership confusion** ("this shouldn't be my job")
+and **value doubt** ("I'm not sure this money is well spent"). Time-back is the *result*
+we deliver; it is not the sentence that gets a reply. Recommended frame: *this shouldn't
+be your job, and the money shouldn't be wasted.*
 
-**2. Onboarding should lead, with gifting as the seasonal spike — not the reverse.**
+**1. Keep the Company Store as the system; never say the words in a cold email.** Two
+independent problems. First, it's commoditized — 45% of promo distributors already offer
+stores (up from 38% in 2021), one platform alone has launched 1.5M of them, and every
+local shop and national platform advertises "free setup, no minimums." Second, and more
+useful: **"company store" is vendor dialect.** Practitioners don't say it unprompted;
+they say "swag," "the shirts," "holiday gifts," "new hire stuff." Writing outbound
+around the phrase Company Store is writing in the seller's language to a reader who uses
+a different one.
+
+There's also a live objection waiting: stores "launch with an initial bump but then
+flatline" and become "the thing no one clicks," because **employees won't spend their
+own money on branded merchandise.** Reported engagement swings from roughly 12% to 90%+
+only when the company funds the spend. So the funded allowance isn't a feature to
+mention later — it's the part that makes the whole thing work, and it belongs in the
+first email. Sell the recurring task we remove, lead with the budget mechanic, and let
+the store be the machine underneath.
+
+**2. Run onboarding as the durable spine, gifting as the seasonal spike — not gifting
+alone.**
 Gifting inboxes are already crowded in August (competitors run "Christmas in July" and
 September 1 early-bird deadlines), and August gifting replies will skew "too early."
 Onboarding is the genuinely uncrowded August angle, it has hard third-party proof of
@@ -92,24 +112,68 @@ That's an argument for the store as a retention layer, and against competing on 
 
 ## 2. Receiver psychology
 
-*(Section pending the persona research pass; see below for what the market and
-seasonal evidence already establish.)*
+Full evidence and quality caveats: **[research/persona-reality.md](research/persona-reality.md)**.
 
-What the evidence supports so far: this work reaches the recipient as an interruption,
-not a project. It arrives on top of a full job — the person collecting sizes is also
-running open enrollment, or the office, or both. It's recurring (every hire, every
-holiday, every reorder), it's low-status ("other duties as assigned"), it produces
-complaints when it goes wrong and no credit when it goes right, and the failure is
-public — a new hire with nothing on day one, or a gift that arrives December 27.
-Holiday gift and party logistics is documented as thankless emotional labor falling
-disproportionately on office managers and admins.
+**What this work feels like on the receiving end.** It isn't a project with a budget and
+a plan. It's an interruption that arrives on top of a full job, recurring (every hire,
+every holiday, every reorder), low-status, and asymmetric — it generates complaints when
+it goes wrong and no credit when it goes right. The failure is also *public*: a new hire
+with nothing on day one, or a gift that lands December 27.
 
-The implication for copy: don't sell them a better catalog. Name the specific moment
-their week gets worse, and show that the moment stops happening.
+**But the emotion isn't exhaustion — it's two other things.**
+
+*Ownership confusion.* The clearest first-person complaint we found: "Part of my job,
+which I dunno why it is me, is to order swag for the company." Not "this takes too
+long." **"Why is this me."** The same shape appears in HR asking who is even supposed to
+own service-anniversary gifts. This work has no natural home, so whoever it lands on
+feels miscast rather than overworked.
+
+*Value doubt.* "I feel like it's a waste of money 🥴" — from an HR practitioner, about
+their own spend. "What gifts should we give employees when nothing has universal
+appeal?" The recurring anxiety in Q4 is **will people actually want this**, not *will it
+arrive on time*. Practitioners ask what to give; only vendors say you're running out of
+time.
+
+**What that means for the email.** The reader is bracing for a pitch that assumes they're
+drowning. They're not drowning — they're unsure this is their job and unsure the money
+is well spent. An email that says "we'll give you your time back" sounds like every SaaS
+ad. An email that says "this always seems to land on you, and the way it's usually done
+wastes half the budget" sounds like someone who's actually seen it.
+
+**What earns a reply, from recipients directly:** do the research first ("if the
+salespeople could only do their market research more thoroughly, then they would save
+us, and themselves, a huge amount of time"); be honest and un-pushy, and they'll route
+you — "if a sales person is upfront and honest, I will help direct them to the correct
+person"; never fake prior interest (a pitch claiming their manager had shown interest
+online was called "a total lie"); don't expect a decision from one touch. The line to
+design toward: **"If we have a need, you have treated us with respect for our time, and
+you aren't pushy — we will probably come to you first."**
+
+**Two pains we should NOT build copy on.** Boxes stored in the office and hunting down
+remote employees' addresses are asserted constantly by vendors and were unattested by
+any practitioner we could reach. Naming a pain the reader doesn't actually have is
+exactly what makes outreach feel like a template.
+
+**Honesty about this evidence:** Reddit blocks our research tooling and G2, Quora,
+Glassdoor and Ask a Manager comment bodies returned 403s, so first-person depth is
+thinner than it should be, and roughly 60% of what the open web says about this pain is
+written by companies selling the fix. The three findings that would most change strategy
+— that time-back is vendor framing, that marketing often owns this, and that size
+collection is already solved by some buyers — should be re-validated through a channel
+that can read Reddit and G2 review bodies before V2 locks.
 
 ## 3. Persona priority
 
-*(Ranking refined pending persona research; the firmographic reality is settled.)*
+**The correction that matters: this job is split, not owned — and it lands on marketing
+more often than we assumed.** The single clearest "I'm stuck with this" quote we found
+came from a marketing person, not HR. HR practitioners themselves describe the work as
+distributed: "the marketing, sales and TA teams give out their preferred swag items."
+The role-ownership consensus is that at large companies it's usually marketing, and at
+small ones "it could be anyone: the office manager, HR, one of the VPs."
+
+An HR-only target list will misfire a meaningful share of the time. That's why V1 tests
+**marketing as a first-class persona**, not as an afterthought — and why the routing
+question in the final email matters more here than in a normal campaign.
 
 Measured availability, US companies (ZoomInfo, Aug 6 2026):
 
@@ -121,23 +185,42 @@ Measured availability, US companies (ZoomInfo, Aug 6 2026):
 | Office Manager | 50–499 | ~116,000 | Classic swag owner at 50–199 |
 | Employee Experience | 50–499 | **~1,300** | **Effectively doesn't exist below 500** |
 
-That last row corrects the original persona list: **Employee Experience is a message
-theme aimed at HR, not a targetable persona at our size.** Facilities is likewise thin
-for this work and drops out of wave 1.
+That last row corrects the original persona list twice over: Employee Experience barely
+exists as a title below 500 employees, **and** it appeared in zero practitioner
+discussions we found. It's a message theme aimed at HR, not a persona. Facilities is
+likewise thin for this work and drops out of wave 1.
 
-Working priority for V1: **HR at 100–500** (onboarding track) and **HR or Office
-Manager at 50–250** (gifting track), with **Operations Manager** as the uniform-heavy
-substitute where HR is absent. Owners enter at 25–100 employees only. The reply data —
-specifically the referral rate and the "not my job" rate per title — will replace this
-ranking with an empirical one inside six weeks; that's the point of the reply taxonomy.
+**Working priority for V1:**
+1. **HR / People at 100–500** — onboarding track. Deepest available pool, owns start
+   dates.
+2. **HR or Office Manager at 50–250** — gifting track. Office Manager is the classic
+   owner at the small end; the two are tested head-to-head on identical firmographics.
+3. **Marketing / brand at 50–250** — ownership-relief track. Highest-signal qualitative
+   evidence, completely untested by us.
+4. **Operations Manager** — the uniform-heavy substitute where HR is thin (trades,
+   logistics, field services). Enters in V2 with the uniform angle.
+5. **Owner/President at 25–100** — only where no HR or office function exists.
+
+The reply data replaces this ranking with an empirical one inside six weeks. The two
+diagnostic numbers are the **referral rate** (they know who owns it — we picked wrong)
+and the **"not my job" rate** (they don't even know who owns it — the work is orphaned
+there, which is itself a selling situation).
 
 ## 4. Offer and positioning
 
 **The positioning sentence** (internal, never pasted into an email):
 
-> You shouldn't need somebody on your payroll coordinating shirts every time you hire
-> someone or thank someone. We run that part — the ordering, the sizes, the addresses,
-> the shipping — out of our own shop, so it stops landing on your desk.
+> This shouldn't be anyone's job, and the money shouldn't go to waste. People pick what
+> they actually want, out of a budget you set and a list you approved — and we make and
+> ship only what's chosen, out of our own shop, in days.
+
+Two halves, and both are load-bearing. *Ownership relief* answers "why is this me."
+*Spend control* answers "is this a waste of money" — and it is also the price answer in
+a year when 55% of buyers report being more price-sensitive than last year, only 2% see
+any easing, and 60% cut quantity first when budgets tighten. Convenience alone is a weak
+argument against budget compression; **"you only pay for what someone actually picked"
+is a cost argument, not a comfort argument.** It happens to also fix the store-adoption
+failure mode, since a store people fund themselves is a store nobody uses.
 
 **Three layers, revealed progressively:**
 - *Email 1 — the task.* One recognizable recurring moment. No product, no company story.
@@ -146,8 +229,9 @@ ranking with an empirical one inside six weeks; that's the point of the reply ta
   that makes a date-based promise credible.
 - *After a reply — the system.* Store, allowances, kits, multi-location, reorders.
 
-**Never in email 1:** the words store, platform, program, solution, streamline; any
-feature list; any discount; any minimum; any claim we can't source.
+**Never in email 1:** the words store, platform, program, solution, streamline, or "time
+back"; any feature list; any discount; any minimum; any claim we can't source. Write the
+object, not the category — "shirts," "the holiday gift," "new hire stuff."
 
 **The honest asset inventory** (all verifiable): family shop since 1985; 85+ embroidery
 heads, screen print and DTF in one building; 3–5 day decoration turnaround; direct
@@ -215,22 +299,42 @@ angle. The reasoning, not the template:
 Ranked by expected signal quality — how much a result teaches us — not just expected
 reply rate.
 
-1. **Onboarding / day one.** Specific, recurring, evergreen, third-party-validated
-   failure mode, sourceable trigger. *Test in V1.*
-2. **Gifting pressure / the size spreadsheet.** Highest immediate revenue, hard
-   deadline, most recognizable artifact of the pain. Seasonally perishable. *Test in V1.*
-3. **Multi-location distribution.** Strong pain where it exists; harder to source
-   reliably (ZoomInfo has no clean location-count field) and narrower. *V2.*
-4. **Uniform program without the rental contract.** Real documented resentment,
-   distinct from everything else in the inbox, fits field-service ICP. Different buyer
-   conversation (contract displacement, longer cycle). *V2 candidate — could outperform
-   both V1 angles for trades.*
-5. **Employee self-service / "stop being the help desk."** Good theme, weak as a
-   standalone cold opener — it describes a mechanism rather than a moment.
-6. **Generic HR admin reduction / "time back."** Deliberately last. As a *headline* it
-   is abstract and indistinguishable from every SaaS pitch. Time-back is the emotional
-   payload underneath a specific story, not the story itself. This is the mission's
-   framing and I'd argue against using it literally — it works when shown, not said.
+1. **Ownership relief — "why is this me."** Highest-quality qualitative evidence we
+   found, and the only angle drawn from a verified first-person complaint rather than
+   vendor copy. Aimed at marketing (where that complaint came from). Completely
+   untested by us, which is exactly why it's worth a V1 cell. *Test in V1.*
+2. **Gifting — "picking something nobody hates."** Highest immediate revenue and a hard
+   deadline, but reframed: the verified Q4 anxiety is taste and waste, not logistics.
+   Funded choice answers both, plus the price objection. Seasonally perishable.
+   *Test in V1.*
+3. **Onboarding — "does it arrive before day one."** Specific, recurring, evergreen,
+   third-party-validated failure mode (a late kit performs like no kit), sourceable
+   hiring trigger, and our production speed is the credible mechanism. Note it is
+   *narrower* than we first thought: size collection alone isn't differentiating, since
+   some buyers already automate it via their ATS. The timing promise is the wedge.
+   *Test in V1.*
+4. **Uniform program without the rental contract.** Real documented resentment (5-year
+   auto-renewals, loss/damage fees at 20–30% of the bill), completely distinct from
+   everything else in the inbox, and it fits the trades/field-services ICP where HR is
+   thin. Different buyer conversation and a longer cycle. *Strong V2 candidate — could
+   outperform all three V1 angles in trades.*
+5. **Service-anniversary / tenure gifts.** An HR-owned, recurring, explicitly
+   ownership-confused surface ("who is responsible for those?") that no competitor is
+   pitching. Small but genuinely unclaimed. *V2/V3.*
+6. **Multi-location brand control.** Real where it exists, but framed by practitioners
+   as brand integrity rather than time, and hard to source reliably — ZoomInfo has no
+   clean location-count field. *V2, targeting-limited.*
+7. **Employee self-service / "stop being the help desk."** Describes a mechanism rather
+   than a moment. Weak as a cold opener.
+8. **Generic admin reduction / "time back."** Last, deliberately. As a headline it is
+   abstract, indistinguishable from every SaaS pitch, and — per the research — not how
+   the buyer describes their own experience. Time-back is the payload underneath a
+   specific story, never the story. **This is the mission's stated framing and the
+   evidence argues against using it literally.**
+
+Note what dropped out: **"boxes in the office" and "chasing remote addresses" are not
+on this list.** Both are asserted constantly by vendors and were unattested by any
+practitioner we could reach.
 
 ## 8. V1 cadence
 
@@ -349,6 +453,15 @@ phrasing. Those seven answers are what make the revenue repeatable.
 - Don't open with the free store, the no-minimums claim, or any feature list.
 - Don't use the saturated vocabulary: made easy, all-in-one, seamless, streamline,
   we handle everything, swag they'll actually love, your partner in.
+- Don't write "company store," "corporate apparel program," or "logo wear" in a cold
+  email. That's seller dialect — buyers say shirts, swag, holiday gifts, new hire stuff.
+- Don't lead with "we'll give you your time back." It's the one frame the research
+  actively contradicts, and it sounds like every SaaS ad in their inbox.
+- Don't build copy on boxes piling up in the office or hunting down remote employees'
+  addresses. Vendors assert both constantly; no practitioner we could reach mentioned
+  either. Naming a pain the reader doesn't have is what makes an email feel generated.
+- Don't pitch a bare store without the funding mechanic. "We tried that and nobody used
+  it" is the objection waiting for us, and it's usually true.
 - Don't fake personalization ("loved your post," "saw you went to…"). It's the most
   reliably detected pattern in the 2026 inbox.
 - Don't reference their email-opening behavior. It's off-putting and, with tracking off,
@@ -371,21 +484,27 @@ phrasing. Those seven answers are what make the revenue repeatable.
 
 ## 14. Recommended first test
 
-**The Company Store "Day One" test — 320 contacts, 5 weeks, prepared for Sal's approval.**
+**The "Whose Job Is This" test — 360 contacts, 5 weeks, prepared for Sal's approval.**
 
-Four cells, roughly 80 contacts each, all four V1 touches, running Tuesday–Thursday
-mornings at 20–30 sends per day:
+Four cells of roughly 90 contacts, all four V1 touches, Tuesday–Thursday mornings,
+20–30 sends per day. Each cell pairs an angle with the persona most likely to feel it,
+because a persona-angle mismatch would tell us nothing useful:
 
 | Cell | Audience | Angle | Question it answers |
 |---|---|---|---|
-| **A1** | Intent-active companies, 100–999 employees, HR titles | Onboarding | Does documented category interest convert on the onboarding angle? |
-| **A2** | Cold, growing (≥10% headcount), 100–499, uniform-heavy industries, HR titles | Onboarding | Does the hiring signal alone produce the same result as intent? |
-| **B1** | Intent-active + professional services / healthcare, 50–250, HR titles | Gifting | Does the October spreadsheet moment land in August? |
-| **B2** | Same firmographics as B1, Office Manager titles | Gifting | Who actually owns gifting at 50–250 — HR or the office? |
+| **A** | HR, 100–500, hiring signal (≥10% headcount growth) | Onboarding — "day one" | Does the late-kit moment convert, given size collection is partly solved? |
+| **B** | HR, 50–250, professional services + healthcare/hospitality | Gifting — "nobody hates it" | Does taste-and-waste framing beat logistics framing in August? |
+| **C** | Office Manager/Admin, 50–250, same firmographics as B | Gifting — "nobody hates it" | **Who actually owns gifting at this size — HR or the office?** |
+| **D** | Marketing/brand, 50–250 | Ownership relief — "why is this me" | Does the strongest qualitative finding hold up against real inboxes? |
 
-A1 versus A2 isolates the value of the intent signal. B1 versus B2 isolates persona
-ownership. A versus B isolates the angle. Every comparison answers a question we'd
-otherwise be guessing at for five months.
+B versus C isolates persona on identical firmographics and identical copy — the
+cleanest read in the test. A versus B versus D compares the three angles. Intent-active
+companies are seeded across all four cells and *tagged* rather than given their own
+cell, so the intent lift reads as a cross-cut without spending a cell on it.
+
+Roughly 40% of contacts should come from the ~400–500 intent-active companies already
+sitting in ZoomInfo; the rest from cold firmographic pulls. One contact per company, no
+exceptions.
 
 **Before the first send, four things must be true:**
 1. A dedicated sending domain is live, authenticated and warmed (start today — the
@@ -399,12 +518,21 @@ otherwise be guessing at for five months.
 4. A response commitment: any reply gets a personal answer from Sal within one business
    day. A warm lead already slipped through the cracks once this year; at this volume,
    ten minutes of Sal's attention per reply is affordable and is the whole point.
+   Recipients told us directly what earns their business — "if we have a need, you have
+   treated us with respect for our time, and you aren't pushy, we will probably come to
+   you first." The response SLA is that promise kept.
 
-**What success looks like at five weeks:** not a revenue number — 320 contacts won't
-produce one reliably. Success is 16–30 replies, 8–14 of them positive, 4–8 qualified
-conversations, at least one opportunity, and — most importantly — a clear read on which
-of the four cells deserves 70% of V2's volume. If gifting outperforms onboarding, V2
-front-loads it before the October wall. If onboarding wins, we have a durable engine for
-the January hiring surge. Either way, we'll know something on September 30 that we're
-currently guessing about, and the second version gets written in the prospects' own
-words rather than ours.
+**What success looks like at five weeks:** not a revenue number — 360 contacts won't
+produce one reliably, and pretending otherwise would set up the wrong decisions. Success
+is roughly 18–35 replies, 9–15 of them positive, 5–9 qualified conversations, at least
+one opportunity, and above all a clear read on which cell earns 70% of V2's volume.
+
+If gifting wins, V2 front-loads it hard before the October wall. If onboarding wins, we
+have an engine that runs straight through the January hiring surge. If the marketing
+cell wins, our entire persona model was wrong in an expensive-to-discover way — and
+we'll have found it out in five weeks for the price of 90 emails.
+
+The deeper deliverable is the language. Every reply that confirms the pain in the
+reader's own words gets harvested, and V2 gets written in their phrasing rather than
+ours. That's the difference between a campaign that runs for five months and a system
+that's measurably smarter at the end of them.
