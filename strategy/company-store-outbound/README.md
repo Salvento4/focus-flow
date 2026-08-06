@@ -1,35 +1,49 @@
-# Company Store Outbound — Strategy Package
+# Company Store Outbound — New Client Acquisition
 
-Built August 6, 2026. Objective: research, messaging strategy, cadence structure, and
-a 3–5 month testing plan for a Company Store outbound campaign. Nothing here has been
-sent — everything is prepared for Sal's review.
+Objective: automated outbound to **new prospective Apparel Boss clients**, Sal-only
+sender, built to run and learn over 3–5 months. Nothing has been sent. Nothing has been
+purchased.
 
-## Read in this order
+## Start here
 
-1. **[decision-package.md](decision-package.md)** — the consolidated decision package
-   (all 14 requested sections: market findings → recommended first test).
-2. **[cadence/v1-cadence.md](cadence/v1-cadence.md)** — the actual V1 emails: subject,
-   body, CTA, delay, and hypothesis per touch.
-3. **System design** (how the Brain learns):
-   - [system/reply-taxonomy.md](system/reply-taxonomy.md) — reply classification and
-     what each teaches
-   - [system/learning-scorecard.md](system/learning-scorecard.md) — metrics, cells,
-     decision rules
-   - [system/test-roadmap.md](system/test-roadmap.md) — V1 → V2 → V3 across the season
-   - [system/personalization-signals.md](system/personalization-signals.md) — allowed
-     signal tiers, forbidden moves
-4. **Research appendices** (evidence behind the decisions): `research/`
+**[execution/blueprint.md](execution/blueprint.md)** — the execution package (A–J):
+onboarding V1, gifting V1, targeting score, intent strategy, personalization rules,
+first wave, scale plan, sending identity, learning plan, and the four decisions Sal
+actually has to make.
 
-## Ground rules encoded throughout
+### The two motions (full copy and specs)
+- **[execution/motion-a-onboarding.md](execution/motion-a-onboarding.md)** — evergreen
+- **[execution/motion-b-gifting.md](execution/motion-b-gifting.md)** — seasonal
 
-- Sal-only sending. No volume optimization — qualified conversations and revenue over
-  send counts.
-- Sell removal-of-work, not merchandise. The store is the mechanism, not the pitch —
-  and the phrase "company store" never appears in a cold email, because buyers don't
-  use it.
-- Lead with ownership relief ("this shouldn't be your job") and spend control ("the
-  money shouldn't be wasted"), not "time back." The research contradicts the time-back
-  frame; see `research/persona-reality.md`.
-- One recognizable problem per email. No feature dumps, no fake personalization.
-- Every experiment tests a named hypothesis with a pre-committed decision rule and a
-  written falsification condition.
+### Targeting and system
+- [execution/prospect-score.md](execution/prospect-score.md) — why is this company being emailed
+- [execution/intent-strategy.md](execution/intent-strategy.md) — 8 topics, measured pools, and why intent is a boost not a qualifier
+- [execution/personalization-rules.md](execution/personalization-rules.md) — signal → angle
+- [execution/sending-identity-spec.md](execution/sending-identity-spec.md) — spec and costs, no purchases
+- [execution/prospect-loop.md](execution/prospect-loop.md) — discover → qualify → send → classify → learn
+
+### Learning system
+- [system/reply-taxonomy.md](system/reply-taxonomy.md) · [system/learning-scorecard.md](system/learning-scorecard.md) · [system/test-roadmap.md](system/test-roadmap.md)
+
+### Research (evidence behind the decisions)
+- [decision-package.md](decision-package.md) — the consolidated research findings
+- [research/](research/) — persona reality, market landscape, cadence principles,
+  seasonal timing, targeting data, Sal's voice
+
+## Principles encoded throughout
+
+- **Recognize the responsibility, don't diminish it.** No email suggests this shouldn't
+  be someone's job. The message is that they shouldn't have to coordinate every detail
+  by hand.
+- **Time back is the outcome, never the headline.** Name the frustrating work first;
+  relief follows from it.
+- **Company Store is the *how*, introduced after relevance** — never in a first email.
+- **Two motions, separate results.** Onboarding and gifting are different reasons to
+  reply and must be measured apart.
+- **Intent boosts, it never qualifies.** Roughly half the top-scoring intent pool is
+  unusable; every account still passes the fit gate.
+- **Personalization is the selection reason.** If we can't say why this person got this
+  email, it doesn't send.
+- **Waves, not volume.** Wave 0 is 15 contacts. Volume increases only because the last
+  wave was clean.
+- **Qualified conversations and revenue over send counts.**
